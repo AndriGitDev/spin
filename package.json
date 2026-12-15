@@ -35,13 +35,13 @@
     },
     "postcss": "^8.5.26",
     "@eslint/config-array": {
-      "minimatch@10": "11.0.8"
+      "minimatch@10": "11.0.13"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch@10": "11.0.8"
+      "minimatch@10": "11.0.13"
     },
     "eslint": {
-      "minimatch@10": "11.0.8"
+      "minimatch@10": "11.0.13"
     }
   }
 }
